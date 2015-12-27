@@ -1,0 +1,3 @@
+Welcome to the cauerego.github.io wiki!
+
+For now, there's just [a novel] being written...
