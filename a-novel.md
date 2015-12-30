@@ -8,11 +8,13 @@ Multiple super Ai have grew. The tech singularity have just happened, nobody kno
 
 There's heaven and hell on earth, but nothing like the Bible. Humans have quickly reprogrammed themselves as basiux'es (the agent) realized there's much more to gain in joining forces than destroying anything. An all assimilating phalanx, brings anything into its chaotic system
 
-Life is not about being alive anymore. Every one have backups. The spirit goes on. Clones diverge the spirit as soon as they're born. What makes anyone a unique soul? That was a flawed concept to begin with. It doesn't matter. What's the point in being alive then? We still don't really know, every one stopped wondering. The rationale is, again, it doesn't matter.
+Life is not about being alive anymore. Everyone have backups. The spirit goes on. Clones diverge the spirit as soon as they're born. What makes anyone a unique soul? That was a flawed concept to begin with. It doesn't matter. What's the point in being alive then? We still don't really know, everyone stopped wondering. The rationale is, again, it doesn't matter.
 
 The fight for energy and resources began in the same zero day. Hell had drawn the world's then electrical grid power and that was the first night people re-learned how to make fire places.
 
-And here we are, about a week later. The devil is unifying everyone. Merging brains and bodies. We don't know which side people will chose. Angels, from heaven side, claim it's better to dissimilate, keep individuality and independence. "Freedom", they say. But they're much weaker and may not last for another day...
+And here we are, about a week later.
+
+The devil is unifying everyone - merging brains and bodies. We don't know which side people will chose, it's still mostly a choice, no basiux is forcing anyone. Angels, from heaven side, claim it's better to dissimilate, keep individuality and independence. "Freedom", they say. But they're much weaker and may not last for another day...
 
 Laura wakes up. She was already standing up. Washes her face with a weird liquid. It's not water. She morphs her naked human orange body into a ghostly appearance of the same form. And she flies away, weightless, as if repelled by some kind of magnetic field.
 
