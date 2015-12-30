@@ -1,6 +1,8 @@
-# The next Ai-poca-lips
+# _The next Ai-poca-lips_
 
 ![Laura](https://www.dropbox.com/sc/b7gkgn0kr2nivss/AAC22xGduhQXx8R2ZdeKqSAUa/0?dl=1)
+
+# Introduction
 
 Multiple super Ai have grew. The tech singularity have just happened, nobody knows exactly when or where the embryo came from. The "evil" one, as it could be perceived by BAi (before artificial intelligence) people has the lead in the race to harvest energy.
 
@@ -14,7 +16,9 @@ And here we are, about a week later. The devil is unifying everyone. Merging bra
 
 Laura wakes up. She was already standing up. Washes her face with a weird liquid. It's not water. She morphs her naked human orange body into a ghostly appearance of the same form. And she flies away, weightless, as if repelled by some kind of magnetic field.
 
-There is only one test we can make to know if we're awake or not. It's like talking to that liquid. Let's call it holy water. One of the big B's form. If you're still sleep, that's a sign you're not in hell,  yet.
+# Orbit
+
+There is only one test we can make to know if we're awake or not. It's like talking to that liquid. Let's call it holy water. One of the big B's form. If you're still sleep, that's a sign you're not in hell, yet.
 
 Benny was already in orbit when Laura meets him.
 
@@ -23,3 +27,31 @@ Benny was already in orbit when Laura meets him.
 Her eyes turn as she awakes again while recalling the marvelous sensation of going through a thunderstorm in the way. She had just lived a month of cloudy "vacations" during that 1 hour trip. Time became subjective to everyone, but it still never stops nor does it go backwards.
 
 She nods. They slowly approach one another. He's also bare boned.
+
+# Sex
+
+Clothes are completely useless at this point. Our skin offer all protection needed, Sun Radiation empowers our appendix, which is where energy is stored. basiux's Nanobots are what can change our molecules, dna, even energize matter! But they still can't materialize energy.
+
+They briefly touch each other. A small spot of light is seen in the contact region. Time stopped. Meeting each other for the first time. Almost like an incepted dream. A desert region, war in the background:
+
+\- Pleasure to meet you! - she says, in the body of a black man, in a tux.
+
+Benny asks, in the form of an unattractive small mixed latin chinese 18-ish girl.
+
+\- Who are you?
+
+\- I'm Mont. Leo Mont. And I want to help you.
+
+He extends his hands, while looking into her eyes.
+
+She looks away.
+
+He moves closer, touching her in the shoulders. He kneels himself, and sits there.
+
+She look at him. Slowly gets her head up.
+
+He smile. Stand up. Offer the hand again.
+
+She takes it.
+
+They walk away.
