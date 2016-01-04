@@ -35,3 +35,11 @@ The next day, the mountain was gone. It became the hole. The other team was stil
 The hole was getting bigger, and cregox knew it wouldn't take long before everyone would fall into it.
 
 > The hole is the tech singularity, by the way. I know stories shouldn't have explanations, but a making of should. And that's the whole point here. Just an analogy to make the making of story clearer and more interesting.
+
+## Intermission - How an idea is born
+
+> Now, I think I'll need to re-think a lot of the story. The elements I want to add here are these: I was surfing the web, saw [IFLscience bringing up sex education](https://plus.google.com/u/0/+Iflscienceofficial/posts/XRtmAUEWJbB?cfem=1), I brought up [monty python](https://www.youtube.com/watch?v=SNjcSF_OKFM), youtube gave me 12 links about sex, 1 about Balas & Bolinhos and [this one completely unrelated about spheres](https://www.youtube.com/watch?v=sKqt6e7EcCs) that I recall have seen in the past but not sure I understood it back then as I did now. Matter is, at some level, exactly like that sphere's material - it can go through. Metals and solids can't, but liquid other states sure do. This could bring a great visual scientific and philosophical effect into the main story!! :)
+
+> Another element for the next chapter would be explaining / expanding the hole analogy and how I'm not trying to climb it down anymore for now (building Mariox will be just about fixing a few bugs right now). I am, instead, trying to alert everyone of it (writing the novel / church of tech meetups). So, this is how I would call the next chapter here in the making of:
+
+# Spherehole
