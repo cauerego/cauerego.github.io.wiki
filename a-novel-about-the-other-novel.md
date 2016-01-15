@@ -43,3 +43,7 @@ The hole was getting bigger, and cregox knew it wouldn't take long before everyo
 > Another element for the next chapter would be explaining / expanding the hole analogy and how I'm not trying to climb it down anymore for now (building Mariox will be just about fixing a few bugs right now). I am, instead, trying to alert everyone of it (writing the novel / church of tech meetups). So, this is how I would call the next chapter here in the making of:
 
 # Spherehole
+
+# A bible
+
+> inspired by life of brian, of course, the comedy aspect could be about mind-time-traveling into the bible writings times and how it was done like we make good movies today - script writing and storytelling.
