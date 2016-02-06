@@ -30,7 +30,7 @@ Her eyes turn as she awakes again while recalling the marvelous sensation of goi
 
 She nods. They slowly approach one another. He's also bare boned.
 
-# Sex
+# Relationship
 
 Clothes are completely useless at this point. Our skin offer all protection needed, Sun Radiation empowers our appendix, which is where energy is stored. basiux's Nanobots are what can change our molecules, dna, even energize matter! But they still can't materialize energy.
 
